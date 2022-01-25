@@ -1,5 +1,5 @@
 webDeb Section D - Class participants:
-* ☆ Rebecca
+* ☆ Rebecca - 💿
 * ☆ Ama
 * ☆ Sidney
 * ☆ Keiani
