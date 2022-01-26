@@ -4,7 +4,7 @@ webDeb Section D - Class participants:
 * ☆ Sidney
 * ☆ Keiani
 * ☆ Gillian
-* ☆ Ysabelle
+* ☆ Ysabelle - 🔗
 * ☆ Araceli
 * ☆ Nadia 
 * ☆ Kai
