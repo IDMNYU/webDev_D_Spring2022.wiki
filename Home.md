@@ -13,7 +13,7 @@ webDeb Section D - Class participants:
 * ☆ Marshall
 * ☆ Dong Young
 * ☆ VAnessa
-* ☆ Fei
+* ☆ Fei - 🍰
 * ☆ Regina
 * ☆ Shangyu
 * ☆ Tianyue - ⚾
