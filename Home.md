@@ -15,5 +15,5 @@ webDeb Section D - Class participants:
 * ☆ Fei
 * ☆ Regina
 * ☆ Shangyu
-* ☆ Tianyue
+* ☆ Tianyue - ⚾
 * ☆ Winnie - 🍯
