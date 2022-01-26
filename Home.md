@@ -1,7 +1,7 @@
 webDeb Section D - Class participants:
 * ☆ Rebecca - 💿
 * ☆ Ama
-* ☆ Sidney
+* ☆ Sidney - 💒
 * ☆ Keiani
 * ☆ Gillian
 * ☆ Ysabelle - 🔗
