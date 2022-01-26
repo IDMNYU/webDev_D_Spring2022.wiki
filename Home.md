@@ -6,7 +6,7 @@ webDeb Section D - Class participants:
 * ☆ Gillian
 * ☆ Ysabelle - 🔗
 * ☆ Araceli
-* ☆ Nadia 
+* ☆ Nadia - ✨
 * ☆ Kai
 * ☆ Roberto
 * ☆ Marshall
