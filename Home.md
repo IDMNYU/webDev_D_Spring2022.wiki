@@ -14,7 +14,7 @@ webDeb Section D - Class participants:
 * ☆ Dong Young
 * ☆ VAnessa
 * ☆ Fei - 🍰
-* ☆ Regina
+* ☆ Regina - 🎃
 * ☆ Shangyu
 * ☆ Tianyue - ⚾
 * ☆ Winnie - 🍯
