@@ -11,7 +11,7 @@ webDeb Section D - Class participants:
 * ☆ Kai - 🍍 
 * ☆ Roberto
 * ☆ Marshall - 😸
-* ☆ Dong Young
+* ☆ Dong Young - ♏
 * ☆ VAnessa
 * ☆ Fei - 🍰
 * ☆ Regina - 🎃
