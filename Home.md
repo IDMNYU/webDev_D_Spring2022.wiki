@@ -4,7 +4,7 @@ webDeb Section D - Class participants:
 * ☆ Ama
 * ☆ Sidney - 💒
 * ☆ Keiani
-* ☆ Gillian
+* ☆ Gillian - 🔮
 * ☆ Ysabelle - 🔗
 * ☆ Araceli
 * ☆ Nadia - ✨
