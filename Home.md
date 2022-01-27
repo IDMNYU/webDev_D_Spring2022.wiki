@@ -8,7 +8,7 @@ webDeb Section D - Class participants:
 * ☆ Ysabelle - 🔗
 * ☆ Araceli
 * ☆ Nadia - ✨
-* ☆ Kai
+* ☆ Kai - 🍍 
 * ☆ Roberto
 * ☆ Marshall
 * ☆ Dong Young
