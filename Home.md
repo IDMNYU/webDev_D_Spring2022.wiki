@@ -18,3 +18,4 @@ webDeb Section D - Class participants:
 * ☆ Shangyu
 * ☆ Tianyue - ⚾
 * ☆ Winnie - 🍯
+* ☆ Vidur -  😸
