@@ -31,5 +31,4 @@
 * marshall [code](https://medium.com/@mbm539/week-01-reading-response-262345812550) + [the site](https://medium.com/@mbm539/week-01-reading-response-262345812550)
 * regina [code](https://github.com/reginauwu/webDev_D_week01/blob/main/week01rw_code.jpg) + [the site](https://github.com/reginauwu/webDev_D_week01/blob/main/week01rw_site.jpg)
 * fei [code](https://twitter.com/feiwang5200/status/1487635504300449795?s=20&t=src0sSpv0bx-jpnfBiVE9w) + [the site](https://twitter.com/feiwang5200/status/1487635504300449795?s=20&t=src0sSpv0bx-jpnfBiVE9w)
-
-
+* araceli [code](https://twitter.com/ilikemysweat/status/1487689867408588800?s=20&t=vZnTxGytnXU5C7RbxF-cjA) + [the site](https://twitter.com/ilikemysweat/status/1487689867408588800?s=20&t=vZnTxGytnXU5C7RbxF-cjA)
