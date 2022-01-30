@@ -30,6 +30,6 @@
 * ysabelle [code](https://www.instagram.com/p/CZUgFYyOyvf/?utm_source=ig_web_copy_link)
 * marshall [code](https://medium.com/@mbm539/week-01-reading-response-262345812550) + [the site](https://medium.com/@mbm539/week-01-reading-response-262345812550)
 * regina [code](https://github.com/reginauwu/webDev_D_week01/blob/main/week01rw_code.jpg) + [the site](https://github.com/reginauwu/webDev_D_week01/blob/main/week01rw_site.jpg)
-* fei [code](https://www.instagram.com/p/CZVtd_jsGh6/?utm_source=ig_web_copy_link) + [the site](https://www.instagram.com/p/CZVui66s_H0/?utm_source=ig_web_copy_link)
+
 
 
