@@ -29,5 +29,6 @@
 * vidur [code](https://twitter.com/_vidurbahl/status/1487203432134062086?cxt=HHwWjMC9kYvpzaMpAAAA) + [the site] (https://twitter.com/_vidurbahl/status/1487203432134062086?cxt=HHwWjMC9kYvpzaMpAAAA)
 * ysabelle [code](https://www.instagram.com/p/CZUgFYyOyvf/?utm_source=ig_web_copy_link)
 * marshall [code](https://medium.com/@mbm539/week-01-reading-response-262345812550) + [the site](https://medium.com/@mbm539/week-01-reading-response-262345812550)
+* regina [code](https://github.com/reginauwu/webDev_D_week01/blob/main/week01rw_code.jpg) + [the site](https://github.com/reginauwu/webDev_D_week01/blob/main/week01rw_site.jpg)
 
 
