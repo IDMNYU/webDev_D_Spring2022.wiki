@@ -32,3 +32,4 @@
 * regina [code](https://github.com/reginauwu/webDev_D_week01/blob/main/week01rw_code.jpg) + [the site](https://github.com/reginauwu/webDev_D_week01/blob/main/week01rw_site.jpg)
 * fei [code](https://twitter.com/feiwang5200/status/1487635504300449795?s=20&t=src0sSpv0bx-jpnfBiVE9w) + [the site](https://twitter.com/feiwang5200/status/1487635504300449795?s=20&t=src0sSpv0bx-jpnfBiVE9w)
 * araceli [code](https://twitter.com/ilikemysweat/status/1487689867408588800?s=20&t=vZnTxGytnXU5C7RbxF-cjA) + [the site](https://twitter.com/ilikemysweat/status/1487689867408588800?s=20&t=vZnTxGytnXU5C7RbxF-cjA)
+* gillian [code](https://twitter.com/gillian_bayne/status/1488025691014717442) + [the site] (https://twitter.com/gillian_bayne/status/1488025691014717442)
