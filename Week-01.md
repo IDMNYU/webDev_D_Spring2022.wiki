@@ -38,5 +38,5 @@
 * Shangyu [code](https://twitter.com/shangyu_xie/status/1488375804866215937/photo/3) + [the site](https://twitter.com/shangyu_xie/status/1488375804866215937/photo/1)
 * keiani [code](https://twitter.com/AllenKeiani/status/1488401019331616772) + [the site](https://twitter.com/AllenKeiani/status/1488401160591523841)
 * kai [code](https://twitter.com/j_kairui/status/1488436417902612484) + [the site](https://twitter.com/j_kairui/status/1488436417902612484)
-* vanessa [code] + [the site](https://wp.nyu.edu/tandonschoolofengineering-vansprocessblog/web-dev-hw1/)
+* vanessa [code](https://wp.nyu.edu/tandonschoolofengineering-vansprocessblog/web-dev-hw1/) + [the site](https://wp.nyu.edu/tandonschoolofengineering-vansprocessblog/web-dev-hw1/)
 
