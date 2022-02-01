@@ -4,6 +4,7 @@
 * Setting up Git + Github Pages
 
 ###### Assignment for Thursday
+**0. Come to campus - we are going to be in person starting thursday**
 1. Download + install [git](https://git-scm.com/) - likely you will install Xcode - recent versions of Xcode also install Git. 
 2. Check to see if git installed: git --version
 3. install git and create a personal access token - https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token
