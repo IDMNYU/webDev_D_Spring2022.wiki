@@ -6,7 +6,7 @@
 ###### Assignment for Thursday
 1. Download + install [git](https://git-scm.com/) - likely you will install Xcode - recent versions of Xcode also install Git. 
 2. Check to see if git installed: git --version
-3. The next "reading": John Berger -  Ways Of Seeing episodes 1, 2, 3, 4 (approx 1 hour 45 minutes), 1972. Take notes. Be prepared to talk about the text in class and to prepare a website response for Monday. There is also a book version you can read [here](http://waysofseeingwaysofseeing.com/ways-of-seeing-john-berger-13.8.pdf). 
+3. The next "reading": John Berger -  Ways Of Seeing episodes 1, 2, 3, 4 (approx 1 hour 45 minutes), 1972. Take notes. Be prepared to talk about the text in class and to prepare a website response for Tuesday. There is also a book version you can read [here](http://waysofseeingwaysofseeing.com/ways-of-seeing-john-berger-13.8.pdf). 
   * episode 1: https://www.youtube.com/watch?v=0pDE4VX_9Kk
   * episode 2: https://www.youtube.com/watch?v=m1GI8mNU5Sg 
   * episode 3: https://www.youtube.com/watch?v=Z7wi8jd7aC4
