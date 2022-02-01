@@ -34,4 +34,5 @@
 * araceli [code](https://twitter.com/ilikemysweat/status/1487689867408588800?s=20&t=vZnTxGytnXU5C7RbxF-cjA) + [the site](https://twitter.com/ilikemysweat/status/1487689867408588800?s=20&t=vZnTxGytnXU5C7RbxF-cjA)
 * gillian [code](https://twitter.com/gillian_bayne/status/1488025691014717442) + [the site](https://twitter.com/gillian_bayne/status/1488025691014717442)
 * nadia [code] (https://twitter.com/HeikalNadia/status/1488319954550145035/photo/1) + [the site] (https://twitter.com/HeikalNadia/status/1488320150696779776/photo/1)
-* winnie [code](https://github.com/zwinniez/IDM_Web_Dev_Course/blob/main/Screen%20Shot%202022-01-31%20at%2010.41.32%20PM.png) + [the site] (https://github.com/zwinniez/IDM_Web_Dev_Course/blob/main/Screen%20Shot%202022-01-31%20at%2010.44.49%20PM.png)
+* winnie [code](https://github.com/zwinniez/IDM_Web_Dev_Course/blob/main/Screen%20Shot%202022-01-31%20at%2010.41.32%20PM.png) + [the site](https://github.com/zwinniez/IDM_Web_Dev_Course/blob/main/Screen%20Shot%202022-01-31%20at%2010.44.49%20PM.png)
+
