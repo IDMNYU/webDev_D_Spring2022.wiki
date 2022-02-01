@@ -41,4 +41,4 @@
 * vanessa [code](https://wp.nyu.edu/tandonschoolofengineering-vansprocessblog/web-dev-hw1/) + [the site](https://wp.nyu.edu/tandonschoolofengineering-vansprocessblog/web-dev-hw1/)
 * Alwyn [code](https://twitter.com/DongTcha/status/1488470704031166465?s=20&t=U6gIq3P9ZbLON0VSqA4h1g)+ [the site](https://twitter.com/DongTcha/status/1488472323917496322?s=20&t=mCGUE8NYBR3bYZMAnoTtRA)
 
-* Sidney [site]file:///Users/sidneyadigun/Downloads/webdv01.html
+* Sidney [site](file:///Users/sidneyadigun/Downloads/webdv01.html)
