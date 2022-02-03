@@ -15,7 +15,7 @@ webDeb Section D - Class participants:
 * ☆ VAnessa
 * ☆ Fei - 🍰
 * ☆ Regina - 🎃
-* ☆ Shangyu - [site](https://github.com/xieshangyu/github.io)
+* ☆ Shangyu - [site](https://xieshangyu.github.io/)
 * ☆ Tianyue - ⚾ - [Class Site](http://tianyue-yi.github.io)
 * ☆ Winnie - 🍯
 * ☆ Vidur -  😸
