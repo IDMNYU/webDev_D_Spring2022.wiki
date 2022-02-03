@@ -6,7 +6,7 @@ webDeb Section D - Class participants:
 * ☆ Keiani - 😶‍🌫️
 * ☆ Gillian - 🔮
 * ☆ Ysabelle - 🔗
-* ☆ Araceli - 🪲, site(https://github.com/swampvermin.github.io)
+* ☆ Araceli - 🪲
 * ☆ Nadia - ✨
 * ☆ Kai - 🍍 
 * ☆ Roberto
