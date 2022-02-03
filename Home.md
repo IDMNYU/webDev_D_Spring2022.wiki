@@ -4,7 +4,7 @@ webDeb Section D - Class participants:
 * ☆ Ama - ♏
 * ☆ Sidney - 💒
 * ☆ Keiani - 😶‍🌫️
-* ☆ Gillian - 🔮, [site] (https://gbayne4.github.io.)
+* ☆ Gillian - 🔮, [site](https://gbayne4.github.io.)
 * ☆ Ysabelle - 🔗
 * ☆ Araceli - 🪲, [site](https://github.com/swampvermin/swampvermin.github.io)
 * ☆ Nadia - ✨
