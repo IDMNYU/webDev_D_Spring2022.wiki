@@ -10,7 +10,7 @@ webDeb Section D - Class participants:
 * ☆ Nadia - ✨
 * ☆ Kai - 🍍 
 * ☆ Roberto
-* ☆ Marshall - 😸
+* ☆ Marshall - 😸, [site](https://marshall-design.github.io)
 * ☆ Dong Young - ♏
 * ☆ VAnessa
 * ☆ Fei - 🍰
