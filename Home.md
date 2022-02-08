@@ -3,7 +3,7 @@ webDeb Section D - Class participants:
 * ☆ Rebecca - 💿
 * ☆ Ama - ♏[Ama's Site](https://aatlove01.github.io/)
 * ☆ Sidney - 💒
-* ☆ Keiani - 😶‍🌫️
+* ☆ Keiani - 😶‍🌫️, [site](https://keiani-a.github.io)
 * ☆ Gillian - 🔮, [site](https://gbayne4.github.io)
 * ☆ Ysabelle - 🔗
 * ☆ Araceli - 🪲, [site](https://github.com/swampvermin/swampvermin.github.io)
