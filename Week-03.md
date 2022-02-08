@@ -6,6 +6,6 @@
 * Intro to Ways of Seeing
 
 ###### Assignment for Thursday
-* Create a response to the Berger txt (Ways of Seeing series)
+Craft a response to the Berger “text.” This shouldn’t be a “written” response. With the bit of HTML you now know - using image, text (or sound or video) and hyperlinks to create a “poster” for your interpretation of Ways of Seeing. If you’ve done any web programming before including CSS - show us what you know. And most importantly: be creative! Post a link to by your name [below]
 
 ##### Class 06 - Thursday February 10
