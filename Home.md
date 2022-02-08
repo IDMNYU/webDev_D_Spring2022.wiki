@@ -12,7 +12,7 @@ webDeb Section D - Class participants:
 * ☆ Roberto
 * ☆ Marshall - 😸, [site](https://marshall-design.github.io)
 * ☆ Dong Young - ♏ [site](https://alwyntcha.github.io/AT/)
-* ☆ VAnessa
+* ☆ VAnessa 🧙🏻‍♂️ [site](https://vanka-t.github.io)
 * ☆ Fei - 🍰 - [site ](https://fei1121.github.io/)
 * ☆ Regina - 🎃
 * ☆ Shangyu - [site](https://xieshangyu.github.io/)
