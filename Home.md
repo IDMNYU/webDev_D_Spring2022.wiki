@@ -7,7 +7,7 @@ webDeb Section D - Class participants:
 * ☆ Gillian - 🔮, [site](https://gbayne4.github.io/2021/)
 * ☆ Ysabelle - 🔗 [site](https://aysabellegalvez.github.io/website.html)
 * ☆ Araceli - 🪲, [site](https://github.com/swampvermin/swampvermin.github.io)
-* ☆ Nadia - ✨
+* ☆ Nadia - ✨, [Site}(file:///Users/nadiaheikal/nadiaheikal.github.io/nadiaheikal.github.io/Homepage/Homepage)
 * ☆ Kai - 🍍 
 * ☆ Roberto
 * ☆ Marshall - 😸, [site](https://marshall-design.github.io)
