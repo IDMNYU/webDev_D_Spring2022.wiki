@@ -1,4 +1,5 @@
 ##### Class 05 - Tuesday February 8
+* Quick look at class sites
 * Review material so far
 * Prototyping with a local HTTP Server
   * [python](https://docs.python.org/2/library/simplehttpserver.html) - mac
