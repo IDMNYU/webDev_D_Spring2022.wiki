@@ -5,6 +5,10 @@
   * [node.js](https://nodejs.org/en/) - wndws (or mac) - and then install the server function: [https://www.npmjs.com/package/http-server](https://www.npmjs.com/package/http-server)
 * Intro to Ways of Seeing
 
+###### Ways of Seeing Optional Further Reading
+* [Ways of Seeing - John Berger, 1972](http://waysofseeingwaysofseeing.com/ways-of-seeing-john-berger-5.7.pdf) - book version of BBC show
+* [The Work of Art in the Age of Mechanical Reproduction - Walter Benjamin, 1935](https://web.mit.edu/allanmc/www/benjamin.pdf)
+
 ###### Assignment for Thursday
 Craft a response to the Berger “text.” This shouldn’t be a “written” response. With the bit of HTML you now know - using image, text (or sound or video) and hyperlinks to create a “poster” for your interpretation of Ways of Seeing. If you’ve done any web programming before including CSS - show us what you know. And most importantly: be creative! Post a link to by your name [below]
 
