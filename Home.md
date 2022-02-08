@@ -2,7 +2,7 @@ webDeb Section D - Class participants:
 ##### [full emoji list via the unicode consortium](https://unicode.org/emoji/charts/full-emoji-list.html)
 * ☆ Rebecca - 💿
 * ☆ Ama - ♏[Ama's Site](https://aatlove01.github.io/)
-* ☆ Sidney - 💒 https://sidadigun.github.io/
+* ☆ Sidney - 💒 [site](https://sidadigun.github.io/)
 * ☆ Keiani - 😶‍🌫️, [site](https://keiani-a.github.io)
 * ☆ Gillian - 🔮, [site](https://gbayne4.github.io/2021/)
 * ☆ Ysabelle - 🔗 [site](https://aysabellegalvez.github.io/website.html)
