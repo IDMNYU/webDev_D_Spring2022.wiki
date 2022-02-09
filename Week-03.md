@@ -16,7 +16,7 @@ Craft a response to the Berger “text.” This shouldn’t be a “written” r
 
 #### Ways of Seeing Response Sites:
 * rebccca's [great response]()
-* sid's (response] (https://sidadigun.github.io/)
+* sid's [response] (https://sidadigun.github.io/)
 
 ##### Class 06 - Thursday February 10
 * Discuss Ways of Seeing responses
