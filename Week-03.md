@@ -25,6 +25,7 @@ Craft a response to the Berger “text.” This shouldn’t be a “written” r
 * Regina's [response](https://reginauwu.github.io/week02/week02rw.html)
 * Ama [{link}](https://aatlove01.github.io/Week3/assignment3.html)
 * Gillian [response](https://gbayne4.github.io/2021/week02/weektwo.html)
+* Vanezza [response](https://vanka-t.github.io/week2-hw.html)
 
 
 ##### Class 06 - Thursday February 10
