@@ -19,7 +19,7 @@ Craft a response to the Berger “text.” This shouldn’t be a “written” r
 * sid's [response] (https://sidadigun.github.io/)
 * Fei's [response](https://fei1121.github.io/week02/week02.html)
 * Abraham [linkto](https://abrahamhung.github.io/webdev/h5)
-* Ama 
+* Ama [Link]
 
 ##### Class 06 - Thursday February 10
 * Discuss Ways of Seeing responses
