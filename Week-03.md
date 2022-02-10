@@ -19,11 +19,11 @@ Craft a response to the Berger “text.” This shouldn’t be a “written” r
 * sid's [response] (https://sidadigun.github.io/)
 * Fei's [response](https://fei1121.github.io/week02/week02.html)
 * Abraham [linkto](https://abrahamhung.github.io/webdev/h5)
-* Ama [Link]
 * Marshall's [response](https://marshall-design.github.io/week02/Week2.html)
 * Alwyn's [Response](https://alwyntcha.github.io/Ways-of-Seeing/)
 * Winnie's [response](https://zwinniez.github.io/week2.html)
 * Regina's [response](https://reginauwu.github.io/week02/week02rw.html)
+* Ama [{link}](https://aatlove01.github.io/Week3/assignment3.html)
 
 
 ##### Class 06 - Thursday February 10
