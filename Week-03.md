@@ -29,6 +29,7 @@ Craft a response to the Berger “text.” This shouldn’t be a “written” r
 * araceli's [response](https://swampvermin.github.io/03.html)
 * keiani's [response](https://keiani-a.github.io/Week03.html)
 * Kai's [response](https://jin-kairui.github.io/nyu/2022/week03.html)
+* Shangyu's [response](https://xieshangyu.github.io/week2/see.html)
 
 ##### Class 06 - Thursday February 10
 * Discuss Ways of Seeing responses
