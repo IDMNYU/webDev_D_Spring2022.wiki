@@ -27,6 +27,7 @@ Craft a response to the Berger “text.” This shouldn’t be a “written” r
 * Gillian [response](https://gbayne4.github.io/2021/week02/weektwo.html)
 * Vanezza [response](https://vanka-t.github.io/week2-hw.html)
 * araceli's [response](https://swampvermin.github.io/03.html)
+* keiani's [response](https://keiani-a.github.io/Week03.html)
 
 ##### Class 06 - Thursday February 10
 * Discuss Ways of Seeing responses
