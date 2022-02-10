@@ -23,6 +23,7 @@ Craft a response to the Berger “text.” This shouldn’t be a “written” r
 * Marshall's [response](https://marshall-design.github.io/week02/Week2.html)
 * Alwyn's [Response](https://alwyntcha.github.io/Ways-of-Seeing/)
 * Winnie's [response](https://zwinniez.github.io/week2.html)
+* Regina's [response](https://reginauwu.github.io/week02/week02rw.html)
 
 
 ##### Class 06 - Thursday February 10
