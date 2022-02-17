@@ -6,14 +6,12 @@
 
 ##### Assignment for Thursday:
 Using an external style sheet - start styling your class site
-  * each "root" page should include the following CSS properties... 
-
 
 #### Class 07 - Thursday February 17
 * Review CSS
 * Pair programming portrait studio
   * Include an external style sheet and create a thoughtful design using at least four new CSS properties you discovered in your research.
-
+#### Go see this Mimi Ọnụọha exhibition, [_Everything That Doesn't Fit_](https://bitforms.art/exhibition/mimi-onuoha-everything-that-didnt-fit/) - before it closes on March 5th. (Take the F to Delancy)
 ##### Assignment for Tuesday:
 * Finish your portrait and post to your class site. Post a link [here]()
 * Read:
