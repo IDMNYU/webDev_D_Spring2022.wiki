@@ -6,8 +6,7 @@
 
 ##### Assignment for Thursday:
 Using an external style sheet - start styling your class site
-  * each "root" page should include the following CSS properties... TBD
-
+  * each "root" page should include the following CSS properties... 
 
 
 #### Class 07 - Thursday February 17
@@ -25,3 +24,10 @@ Using an external style sheet - start styling your class site
   * https://cssgridgarden.com/
 
 ###### Class portraits:
+* Ysabelle + Gillian
+* Winnie + Kai
+* Regina + Fei
+* Marshall + Nadia
+* Ama + Keiani
+* Alwyn + Shangyu
+* Aracelli + Tia
