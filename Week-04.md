@@ -11,7 +11,7 @@ Using an external style sheet - start styling your class site
 * Review CSS
 * Pair programming portrait studio
   * Include an external style sheet and create a thoughtful design using at least four new CSS properties you discovered in your research.
-#### Go see this Mimi Ọnụọha exhibition, [_Everything That Doesn't Fit_](https://bitforms.art/exhibition/mimi-onuoha-everything-that-didnt-fit/) - before it closes on March 5th. (Take the F to Delancy)
+#### Go see this Mimi Ọnụọha exhibition, [_Everything That Didn't Fit_](https://bitforms.art/exhibition/mimi-onuoha-everything-that-didnt-fit/) - before it closes on March 5th. (Take the F to Delancy)
 ##### Assignment for Tuesday:
 * Finish your portrait and post to your class site. Post a link [here]()
 * Read:
