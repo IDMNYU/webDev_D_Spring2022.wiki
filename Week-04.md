@@ -13,6 +13,7 @@ Using an external style sheet - start styling your class site
 #### Class 07 - Thursday February 17
 * Review CSS
 * Pair programming portrait studio
+  * Include an external style sheet and create a thoughtful design using at least four new CSS properties you discovered in your research.
 
 ##### Assignment for Tuesday:
 * Finish your portrait and post to your class site. Post a link [here]()
