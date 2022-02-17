@@ -1,4 +1,7 @@
 #### Class 08 - Tuesday February 22
+* Discuss class portraits
+* Intro to net.art
+* Site maps + wireframes
 
 
 ##### Assignment for Thursday:
