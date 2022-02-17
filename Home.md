@@ -18,5 +18,4 @@ webDeb Section D - Class participants:
 * ☆ Shangyu - [site](https://xieshangyu.github.io/)
 * ☆ Tianyue - ⚾ - [Class Site](http://tianyue-yi.github.io)
 * ☆ Winnie - 🍯 - [site](https://zwinniez.github.io/)
-* ☆ Vidur -  😸
 * ☆ Abraham - 🦝 - [site](https://abrahamhung.github.io/)
