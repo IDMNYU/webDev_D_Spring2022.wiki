@@ -11,11 +11,16 @@ Using an external style sheet - start styling your class site
 
 
 #### Class 07 - Thursday February 17
-*
+* Review CSS
+* Pair programming portrait studio
+
 ##### Assignment for Tuesday:
+* Finish your portrait and post to your class site. Post a link [here]()
 * Read:
   * [Web Work - A History of Internet Art](http://oldobjectsnewideas.com/_reading/greene_netart.pdf) - Rachel Greene, 2000
   * [With Galleries Closed, a Moment for Net Artists to Shine](https://www.nytimes.com/2020/05/06/arts/net-artists-galleries-coronavirus.html) - May 2020
 * Do the following exercises:
   * https://flexboxfroggy.com/
   * https://cssgridgarden.com/
+
+###### Class portraits:
