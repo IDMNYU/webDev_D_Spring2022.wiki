@@ -5,7 +5,9 @@
 
 
 ##### Assignment for Thursday:
-
+* Do the following exercises:
+  * https://flexboxfroggy.com/
+  * https://cssgridgarden.com/
 
 #### Class 09 - Thursday February 24
 *
