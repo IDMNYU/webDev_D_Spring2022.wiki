@@ -13,7 +13,7 @@ Using an external style sheet - start styling your class site
   * Include an external style sheet and create a thoughtful design using at least four new CSS properties you discovered in your research.
 #### Go see this Mimi Ọnụọha exhibition, [_Everything That Didn't Fit_](https://bitforms.art/exhibition/mimi-onuoha-everything-that-didnt-fit/) - before it closes on March 5th. (Take the F to Delancy)
 ##### Assignment for Tuesday:
-* Finish your portrait and post to your class site. Post a link [here]()
+* Finish your portrait and post to your class site (maybe you need to meet yr partner over the weekend irl or over zoom?!). Post a link by your names below.
 * Read:
   * [Web Work - A History of Internet Art](http://oldobjectsnewideas.com/_reading/greene_netart.pdf) - Rachel Greene, 2000
   * [With Galleries Closed, a Moment for Net Artists to Shine](https://www.nytimes.com/2020/05/06/arts/net-artists-galleries-coronavirus.html) - May 2020
