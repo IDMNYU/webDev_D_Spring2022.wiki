@@ -20,7 +20,7 @@ Using an external style sheet - start styling your class site
 
 
 ###### Class portraits:
-* Ysabelle + Gillian
+* Ysabelle + Gillian [portrait of Gillian ](https://aysabellegalvez.github.io/portrait.html)
 * Winnie + Kai
 * Regina + Fei
 * Marshall + Nadia
