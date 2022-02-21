@@ -23,7 +23,7 @@ Using an external style sheet - start styling your class site
 * Ysabelle + Gillian [portrait of Gillian](https://aysabellegalvez.github.io/portrait.html) and [portrait of Ysabelle](https://gbayne4.github.io/2021/portrait/index.html)
 * Winnie + Kai
 * Regina + Fei [Regina's Portrait](https://fei1121.github.io/portrait/portrait.html)
-* Marshall + Nadia
+* Marshall + Nadia [portrait of Nadia](https://marshall-design.github.io/week04/Week4.html)
 * Ama + Keiani
 * Alwyn + Shangyu
 * Aracelli + Tia
