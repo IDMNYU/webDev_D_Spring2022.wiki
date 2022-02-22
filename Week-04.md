@@ -25,5 +25,5 @@ Using an external style sheet - start styling your class site
 * Regina + Fei [Regina's Portrait](https://fei1121.github.io/portrait/portrait.html) + [Fei's Portrait](https://reginauwu.github.io/fei%20portfolio/portfolio)
 * Marshall + Nadia [portrait of Nadia](https://marshall-design.github.io/week04/Week4.html)
 * Ama + Keiani [surprise](https://aatlove01.github.io/Week4/netArt.html) + [for Ama](https://keiani-a.github.io/Week04.html)
-* Alwyn [Portrait](https://alwyntcha.github.io/Portrait/) + Shangyu
+* Alwyn [Portrait](https://alwyntcha.github.io/Portrait/) + Shangyu [Portrait](https://xieshangyu.github.io/week4/portraits.html)
 * Araceli's [Portrait of Tia](https://swampvermin.github.io/week5/05.html) + Tia [Portrait of Araceli](https://tianyue-yi.github.io/Week03_Portrait/sketch.html)
