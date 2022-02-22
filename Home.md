@@ -16,6 +16,6 @@ webDeb Section D - Class participants:
 * ☆ Fei - 🍰 - [site ](https://fei1121.github.io/)
 * ☆ Regina - 🎃 - [site](https://reginauwu.github.io/)
 * ☆ Shangyu - [site](https://xieshangyu.github.io/)
-* ☆ Tia(nyue) - ⚾ - [Class Site](http://tianyue-yi.github.io)
+* ☆ Tianyue - ⚾ - [Class Site](http://tianyue-yi.github.io)
 * ☆ Winnie - 🍯 - [site](https://zwinniez.github.io/)
 * ☆ Abraham - 🦝 - [site](https://abrahamhung.github.io/)
