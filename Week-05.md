@@ -3,7 +3,7 @@
 * Intro to net.art
 * Site maps + wireframes
 
-
+#### Go see this Mimi Ọnụọha exhibition, [_Everything That Didn't Fit_](https://bitforms.art/exhibition/mimi-onuoha-everything-that-didnt-fit/) - before it closes on March 5th. (Take the F to Delancy)
 ##### Assignment for Thursday:
 * Do the following exercises:
   * https://flexboxfroggy.com/
