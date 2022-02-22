@@ -26,4 +26,4 @@ Using an external style sheet - start styling your class site
 * Marshall + Nadia [portrait of Nadia](https://marshall-design.github.io/week04/Week4.html)
 * Ama + Keiani [surprise](https://aatlove01.github.io/Week4/netArt.html)
 * Alwyn + Shangyu
-* Aracelli + Tia [Portrait of Araceli](https://tianyue-yi.github.io/Week03_Portrait/sketch.html)
+* Araceli's [Portrait of Tia](https://swampvermin.github.io/week5/05.html) + Tia [Portrait of Araceli](https://tianyue-yi.github.io/Week03_Portrait/sketch.html)
