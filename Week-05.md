@@ -24,7 +24,7 @@ Spend time with the work together and talk about the experience of looking at it
 * Abraham + Sidney
 * Keiani + Araceli
 * Gillian + Ysabelle
-* Nadia + Marshall : Screenfull
+* Nadia + Marshall : Screenfull [site] (https://anthology.rhizome.org/screenfull)
 * Alwn + Vanessa
 * Fei + Regina
 * Shangyu + Tia
