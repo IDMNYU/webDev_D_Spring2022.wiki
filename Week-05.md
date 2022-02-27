@@ -23,7 +23,7 @@ Spend time with the work together and talk about the experience of looking at it
 ##### Net.Art Pair Programming Presentation Project pairs - 
 * Abraham + Sidney
 * Keiani + Araceli
-* Gillian + Ysabelle
+* Gillian + Ysabelle [Image Objects](https://anthology.rhizome.org/image-objects)
 * Nadia + Marshall : Screenfull [site] (https://anthology.rhizome.org/screenfull)
 * Alwn + Vanessa
 * Fei + Regina
