@@ -26,7 +26,7 @@ Spend time with the work together and talk about the experience of looking at it
 * Gillian + Ysabelle [Image Objects](https://anthology.rhizome.org/image-objects)
 * Nadia + Marshall : [Screenfull](https://anthology.rhizome.org/screenfull)
 * Alwn + Vanessa
-* Fei + Regina
+* Fei + Regina [female extension](https://anthology.rhizome.org/female-extension)
 * Shangyu + Tia
 * Ama + Roberto
 * Winnie + Kai
