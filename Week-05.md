@@ -24,7 +24,7 @@ Spend time with the work together and talk about the experience of looking at it
 * Abraham + Sidney
 * Keiani + Araceli [latino database](https://anthology.rhizome.org/netart-latino-database)
 * Gillian + Ysabelle [Image Objects](https://anthology.rhizome.org/image-objects)
-* Nadia + Marshall : Screenfull [Screenful](https://anthology.rhizome.org/screenfull)
+* Nadia + Marshall : [Screenfull](https://anthology.rhizome.org/screenfull)
 * Alwn + Vanessa
 * Fei + Regina
 * Shangyu + Tia
