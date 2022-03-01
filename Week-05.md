@@ -21,7 +21,7 @@ Spend time with the work together and talk about the experience of looking at it
 ***
 
 ##### Net.Art Pair Programming Presentation Project pairs - 
-* Abraham + Sidney
+* Abraham + Sidney [vote-auction](https://anthology.rhizome.org/vote-auction)
 * Keiani + Araceli [latino database](https://anthology.rhizome.org/netart-latino-database)
 * Gillian + Ysabelle [Image Objects](https://anthology.rhizome.org/image-objects)
 * Nadia + Marshall : [Nine Eyes of Google Street View](https://anthology.rhizome.org/9-eyes)
