@@ -29,6 +29,6 @@ Spend time with the work together and talk about the experience of looking at it
 * Fei + Regina [female extension](https://anthology.rhizome.org/female-extension)
 * Shangyu + Tia
 * Ama + Roberto
-* Winnie + Kai [out 4 pizza] (https://anthology.rhizome.org/out_4_pizza)
+* Winnie + Kai [out 4 pizza](https://anthology.rhizome.org/out_4_pizza) 
 
 
