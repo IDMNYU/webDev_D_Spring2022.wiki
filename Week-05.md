@@ -25,10 +25,10 @@ Spend time with the work together and talk about the experience of looking at it
 * Keiani + Araceli [latino database](https://anthology.rhizome.org/netart-latino-database)
 * Gillian + Ysabelle [Image Objects](https://anthology.rhizome.org/image-objects)
 * Nadia + Marshall : [Nine Eyes of Google Street View](https://anthology.rhizome.org/9-eyes)
-* Alwyn + Vanessa : [EVERYTHINGIVEEVERWANTEDTOKNOW.COM](https://anthology.rhizome.org/everythingiveeverwantedtoknow-com)
+* Alwyn + Ama : [EVERYTHINGIVEEVERWANTEDTOKNOW.COM](https://anthology.rhizome.org/everythingiveeverwantedtoknow-com)
 * Fei + Regina [female extension](https://anthology.rhizome.org/female-extension)
 * Shangyu + Tia
-* Ama + Roberto
+* Vanessa + Roberto
 * Winnie + Kai [out 4 pizza](https://anthology.rhizome.org/out_4_pizza) 
 
 
