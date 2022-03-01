@@ -7,6 +7,7 @@ Finish your pair programming project slide deck. Come to class prepared to prese
 
 
 #### Class 11 - Thursday March 03
-net.art presentations:
+No class. Use this time to arrage to meet and work with your partner on your presentation. 
 
 ##### Assignment for Tuesday:
+Come to class prepared to present your project to the class. 
