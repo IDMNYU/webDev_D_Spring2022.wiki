@@ -9,3 +9,4 @@ No class. Use this time to arrage to meet and work with your partner on your pre
 Come to class prepared to present your project to the class. 
 
 ##### Net.art presentations
+Kai + Winnie (presentation)[https://zwinniez.github.io/week6/pages/]
