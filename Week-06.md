@@ -7,3 +7,5 @@ No class. Use this time to arrage to meet and work with your partner on your pre
 
 ##### Assignment for Tuesday:
 Come to class prepared to present your project to the class. 
+
+##### Net.art presentations
