@@ -12,7 +12,7 @@
 #### Class 09 - Thursday February 24
 * responsive web 
   * flex + grid display
-* [Intro to:  💾   Pair programming presentation net.art project](https://github.com/IDMNYU/webDev_D_Spring2022/blob/main/week05/net_art.md)
+* [Intro to:  💾   Pair programming presentation net.art project](https://xieshangyu.github.io/week3/homepage.html)
 ##### Assignment for Tuesday:
 Research which artwork you would like to present. Meet with your partner and once you decide post a link to the work by your names here. **You can not do an artwork that has been posted by another pair!!**
 
