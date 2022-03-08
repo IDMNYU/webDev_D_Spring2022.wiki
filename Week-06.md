@@ -10,4 +10,5 @@ Come to class prepared to present your project to the class.
 
 ##### Net.art presentations
 Kai + Winnie [presentation](https://zwinniez.github.io/week6/pages/)
-Ysabelle & Gillian [presentation](https://aysabellegalvez.github.io/imageobjects.html?backbutton.x=68&backbutton.y=52)
+Fei + Regina [presentation](https://reginauwu.github.io/week05/femex.html)
+
