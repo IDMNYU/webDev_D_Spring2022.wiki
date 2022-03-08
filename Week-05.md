@@ -29,6 +29,6 @@ Spend time with the work together and talk about the experience of looking at it
 * Fei + Regina [female extension](https://anthology.rhizome.org/female-extension)&&[ Presentation](https://reginauwu.github.io/week05/femex.html)
 * Shangyu + Tia [TEN easy pieces](http://we-link.chronusartcenter.org/) & [presentation](https://xieshangyu.github.io/week3/homepage.html)
 * Vanessa + Roberto
-* Winnie + Kai [out 4 pizza](https://anthology.rhizome.org/out_4_pizza) & [presentation](https://jin-kairui.github.io/nyu/2022/index.html)
+* Winnie + Kai [out 4 pizza](https://anthology.rhizome.org/out_4_pizza) & [presentation](https://jin-kairui.github.io/nyu/2022/week06/wk6pgs/index.html)
 
 
