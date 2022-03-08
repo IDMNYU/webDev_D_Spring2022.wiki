@@ -13,7 +13,7 @@ Kai + Winnie [presentation](https://zwinniez.github.io/week6/pages/)
 
 Fei + Regina [presentation](https://reginauwu.github.io/week05/femex.html)
 
-Marshall + Murphy [presentation](https://marshall-design.github.io/Presentation/googlesv.html)
+Marshall + Nadia [presentation](https://marshall-design.github.io/Presentation/googlesv.html)
 
 Abraham [presentation](https://abrahamhung.github.io/webdev/netart.html)
 
