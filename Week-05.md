@@ -27,7 +27,7 @@ Spend time with the work together and talk about the experience of looking at it
 * Nadia + Marshall : [Nine Eyes of Google Street View](https://anthology.rhizome.org/9-eyes)
 * Alwyn + Ama : [EVERYTHINGIVEEVERWANTEDTOKNOW.COM](https://anthology.rhizome.org/everythingiveeverwantedtoknow-com)
 * Fei + Regina [female extension](https://anthology.rhizome.org/female-extension)
-* Shangyu + Tia [TEN easy pieces](http://we-link.chronusartcenter.org/) & [presentation](https://xieshangyu.github.io/week5/js/index.html)
+* Shangyu + Tia [TEN easy pieces](http://we-link.chronusartcenter.org/) & [presentation](https://xieshangyu.github.io/week3/homepage.html)
 * Vanessa + Roberto
 * Winnie + Kai [out 4 pizza](https://anthology.rhizome.org/out_4_pizza) & [presentation](https://jin-kairui.github.io/nyu/2022/index.html)
 
