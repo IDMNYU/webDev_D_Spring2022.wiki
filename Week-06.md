@@ -14,3 +14,5 @@ Kai + Winnie [presentation](https://zwinniez.github.io/week6/pages/)
 Fei + Regina [presentation](https://reginauwu.github.io/week05/femex.html)
 
 Marshall + Murphy [presentation](https://marshall-design.github.io/Presentation/googlesv.html)
+
+Shangyu + Tia [presentation](https://xieshangyu.github.io/week3/homepage.html)
