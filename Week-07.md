@@ -7,4 +7,7 @@ Pair programming net.art presentations
 
 
 #### Class 13 - Thursday March 10
-Finish pair programming net.art presentations
+* Finish pair programming net.art presentations
+* book party
+* CSS animations
+* hosting a p5 sketch in the browser
