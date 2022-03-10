@@ -11,3 +11,6 @@ Pair programming net.art presentations
 * book party
 * CSS animations
 * hosting a p5 sketch in the browser
+
+##### 🌴🌴🌴🌴🌴🌴🌴 Spring break nxt week
+##### Assignment for Tuesday March 21
