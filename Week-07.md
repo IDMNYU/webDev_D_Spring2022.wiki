@@ -16,4 +16,4 @@ Pair programming net.art presentations
 ##### Assignment for Tuesday March 21
 Create an interactive "poster" for your book. You should incorporate CSS animations in some way.
 
-https://editor.p5js.org/aatlove/sketches/FPv7AO4eA
+https://editor.p5js.org/aatlove/sketches/8rm2_tC8v
