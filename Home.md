@@ -10,7 +10,7 @@ webDeb Section D - Class participants:
 * ☆ Kai - 🍍 [site](https://jin-kairui.github.io/nyu/2022/index1.html)
 * ☆ Roberto - 💎 [site](https://montesdeocar.github.io/MontesdeocaR/)
 * ☆ Marshall - 😸, [site](https://marshall-design.github.io)
-* ☆ Dong Young - ♏ [site](https://alwyntcha.github.io/AT/)
+* ☆ Dong Young - ♏ [site](https://alwyntcha.github.io/Alwyn/)
 * ☆ VAnessa 🧙🏻‍♂️ [site](https://vanka-t.github.io)
 * ☆ Fei - 🍰 - [site ](https://fei1121.github.io/)
 * ☆ Regina - 🎃 - [site](https://reginauwu.github.io/)
