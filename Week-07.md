@@ -16,3 +16,5 @@ Pair programming net.art presentations
 ##### Assignment for Tuesday March 21
 Create an interactive "poster" for your book. You should incorporate CSS animations in some way.
 
+Alwyn: [STEAL LIKE AN ARTIST](https://alwyntcha.github.io/bookcover/)
+
