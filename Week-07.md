@@ -17,5 +17,6 @@ Pair programming net.art presentations
 Create an interactive "poster" for your book. You should incorporate CSS animations in some way.
 
 Alwyn: [STEAL LIKE AN ARTIST](https://alwyntcha.github.io/BookCover/)
+
 Fei: [Matilda](https://fei1121.github.io/week07/week07.html)
 
