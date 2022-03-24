@@ -46,3 +46,4 @@ Ama : [Love and Other Theories ](https://aatlove01.github.io/Week7/bookPoster.ht
 Nadia: [I was told there'd be cake] (https://nadiaheikal.github.io/bookreview/cake.html)
 
 Shangyu: [The Threebody problem](https://xieshangyu.github.io/week3/homepage.html)
+shangyu:[backup](https://xieshangyu.github.io/week7/js/index.html)
