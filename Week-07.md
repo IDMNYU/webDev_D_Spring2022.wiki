@@ -43,3 +43,5 @@ Ysabelle: [The Sun and Her Flowers](https://aysabellegalvez.github.io/bookposter
 Shangyu: [The Threebody problem](https://xieshangyu.github.io/week7/js/index.html)
 
 Ama : [Love and Other Theories ](https://aatlove01.github.io/Week7/bookPoster.html)
+
+Nadia: [I was told there'd be cake] (https://nadiaheikal.github.io/bookreview/cake.html)
