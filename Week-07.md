@@ -37,3 +37,5 @@ Kai: [Superflat](https://jin-kairui.github.io/nyu/2022/week07/wk7pgs/week07.html
 Vanessa: [We](https://vanka-t.github.io/book-poster/we-book-poster.html)
 
 Araceli: [1984](https://swampvermin.github.io/week7/07.html)
+
+Ysabelle: [The Sun and Her Flowers](https://aysabellegalvez.github.io/bookposter.html)
