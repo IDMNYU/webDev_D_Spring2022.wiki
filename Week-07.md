@@ -24,5 +24,5 @@ Marshall: [Slaughter-Five](https://marshall-design.github.io/poster/poster.html)
 
 Winnie: [code](https://zwinniez.github.io/week7/)
 
-Tia:[Runaway](tianyue-yi.github.io/Week07/Runaway.html)
+Tia: [Runaway](tianyue-yi.github.io/Week07/Runaway.html)
 
