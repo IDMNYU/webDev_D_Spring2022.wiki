@@ -26,5 +26,5 @@ Winnie: [code](https://zwinniez.github.io/week7/)
 
 Tia: [Runaway](tianyue-yi.github.io/Week07/Runaway.html)
 
-keiani: [This Thing Between Us](https://keiani-a.github.io/Week07/thingbetweenus.html) (not very spooky, but maybe flash warning?)
+keiani: [This Thing Between Us](https://keiani-a.github.io/Week07/thingbetweenus.html) (small flash warning)
 
