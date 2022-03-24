@@ -24,7 +24,7 @@ Marshall: [Slaughter-Five](https://marshall-design.github.io/poster/poster.html)
 
 Winnie: [code](https://zwinniez.github.io/week7/)
 
-Tia: [Runaway](tianyue-yi.github.io/Week07/Runaway.html)
+Tia: [Runaway](https://tianyue-yi.github.io/Week07/Runaway.html)
 
 keiani: [This Thing Between Us](https://keiani-a.github.io/Week07/thingbetweenus.html) (small flash warning)
 
