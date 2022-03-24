@@ -29,3 +29,5 @@ Tia: [Runaway](tianyue-yi.github.io/Week07/Runaway.html)
 keiani: [This Thing Between Us](https://keiani-a.github.io/Week07/thingbetweenus.html) (small flash warning)
 
 Gillian: [Unbound](https://gbayne4.github.io/2021/week08/week08.html)
+
+Regina: [Shounen Jump](https://reginauwu.github.io/week07/poster.html)
