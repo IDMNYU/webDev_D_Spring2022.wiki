@@ -40,4 +40,4 @@ Araceli: [1984](https://swampvermin.github.io/week7/07.html)
 
 Ysabelle: [The Sun and Her Flowers](https://aysabellegalvez.github.io/bookposter.html)
 
-Shangyu: [The Threebody problem](xieshangyu.github.io/week7/js/index.html)
+Shangyu: [The Threebody problem](https://xieshangyu.github.io/week7/js/index.html)
