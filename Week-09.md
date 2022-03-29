@@ -1,4 +1,4 @@
-#### Class 16 - Tuesday2 March 29
+#### Class 16 - Tuesday March 29
 * Discuss reading
 * Intro to Native EcmaScript (JavaScript)
   * they style property object - on [MDN](https://developer.mozilla.org/en-US/docs/Web/API/ElementCSSInlineStyle/style)
@@ -11,9 +11,9 @@
   * if you were not in class today review the sample code + notes and get started on your own button. 
 
 
-#### Class 17 - Tuesday2 March 31
+#### Class 17 - Thursday March 31
 * Code Studio - the button!
-* discuss button assignment
+* Discuss button assignment
 
 #### Assignment for Tuesday
 Using ** only ** native Javascript - create a web site in response to [The Medium is the Massage](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf). Add a link to your work below by the start of class. 
