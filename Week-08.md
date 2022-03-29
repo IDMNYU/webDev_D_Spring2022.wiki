@@ -1,6 +1,6 @@
 #### Class 15 - Thursday March 24
 * discuss hw
-* Intro to native javascript
+* Intro to The Medium is the Message
 
 ##### Assignment for Tuesday:
 * Read - [The Medium is the Massage](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf) - Marshall McLuhan + Quentin Fiore, 1967. Come to class prepared to discuss the reading
