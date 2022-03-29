@@ -7,7 +7,8 @@
 ##### Assignment for Thursday:
 * Read: [w3 - what is the DOM?](https://www.w3.org/TR/DOM-Level-1/introduction.html)
 * Read: [How to Apply CSS Styles to Page Elements Using JS](https://medium.com/javascript-in-plain-english/how-to-apply-css-styles-to-page-elements-using-javascript-e6d4a22a40de)
-* Work on your button code and come to class on Thursday prepared to continue working with your partner on your assignments
+* Work on your button code and come to class on Thursday prepared to continue working with your partner on your assignments. You will have the first half of class to finish up your code.
+  * if you were not in class today review the sample code + notes and get started on your own button. 
 
 
 #### Class 17 - Tuesday2 March 31
