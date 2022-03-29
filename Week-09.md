@@ -12,6 +12,7 @@
 
 
 #### Class 17 - Thursday March 31
+* more native javascript
 * Code Studio - the button!
 * Discuss button assignment
 
