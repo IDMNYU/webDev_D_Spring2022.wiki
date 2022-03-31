@@ -1,5 +1,5 @@
 #### Class 18 - Tuesday April 5
-* Discuss reading
+##### The Medium is the Massage Response Sites:
 
 ##### Assignment for Thursday:
 
