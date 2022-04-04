@@ -1,4 +1,4 @@
-#### Class20 - Tuesday April 12
+#### Class 20 - Tuesday April 12
 
 
 ##### Assignment for Thursday:
