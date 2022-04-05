@@ -3,7 +3,7 @@
 
 ##### The Medium is the Massage Response Sites:
 
-Gillian [site](https://gbayne4.github.io/2021/week10/week10.html)
+Gillian's [site](https://gbayne4.github.io/2021/week10/week10.html)
 
 ##### Assignment for Thursday:
 
