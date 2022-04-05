@@ -9,7 +9,6 @@
 * Tia's [response](https://tianyue-yi.github.io/Week09/response.html)
 * Vanessa's [response](https://vanka-t.github.io/media_massage/new-index.html/index.html)
 * Regina's [response](https://reginauwu.github.io/week10/index.html)
-* Ysabelle [response](https://aysabellegalvez.github.io/mediummassage.html)
 * Ama [site](https://aatlove01.github.io/Week10/index.html)
 * Shangyu[response](https://xieshangyu.github.io/week10/index.html)
 * Marshall [response](https://marshall-design.github.io/week09/index.html)
