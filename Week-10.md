@@ -10,7 +10,7 @@
 * Vanessa's [response](https://vanka-t.github.io/media_massage/new-index.html/index.html)
 * Regina's [response](https://reginauwu.github.io/week10/index.html)
 * Ysabelle [response](https://aysabellegalvez.github.io/mediummassage.html)
-Ama [Ama](https://aatlove01.github.io/Week10/index.html)
+* Ama [site](https://aatlove01.github.io/Week10/index.html)
 
 ##### Assignment for Thursday:
 
