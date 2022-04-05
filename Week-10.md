@@ -13,9 +13,9 @@
 * Shangyu[response](https://xieshangyu.github.io/week10/index.html)
 * Marshall [response](https://marshall-design.github.io/week09/index.html)
 * Abraham [link](https://abrahamhung.github.io/webdev/mediumMassage.html)
+* Ysabelle [response](https://aysabellegalvez.github.io/mediummassage.html)
 
 ##### Assignment for Thursday:
 
 #### Class 19 - Thursday April 7
 * Intro to JQuery
-* Marshall & Tia :)
