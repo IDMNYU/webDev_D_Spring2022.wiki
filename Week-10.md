@@ -4,8 +4,8 @@
 ##### The Medium is the Massage Response Sites:
 
 Gillian's [site](https://gbayne4.github.io/2021/week10/week10.html)
-araceli's [site](https://swampvermin.github.io/week10/10.html)
-Kai [site](https://jin-kairui.github.io/nyu/2022/week09/themedium.html)
+* araceli's [site](https://swampvermin.github.io/week10/10.html)
+* Kai [site](https://jin-kairui.github.io/nyu/2022/week09/themedium.html)
 
 ##### Assignment for Thursday:
 
