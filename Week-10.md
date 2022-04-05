@@ -20,3 +20,4 @@
 #### Class 19 - Thursday April 7
 * Intro to JQuery
 * Ama & Keiani 
+* Marshall & Tia
