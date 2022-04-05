@@ -7,6 +7,7 @@ Gillian's [site](https://gbayne4.github.io/2021/week10/week10.html)
 * araceli's [site](https://swampvermin.github.io/week10/10.html)
 * Kai [site](https://jin-kairui.github.io/nyu/2022/week09/themedium.html)
 * Tia's [response](https://tianyue-yi.github.io/Week09/response.html)
+* Vanessa's [response](https://vanka-t.github.io/media_massage/new-index.html/index.html)
 
 ##### Assignment for Thursday:
 
