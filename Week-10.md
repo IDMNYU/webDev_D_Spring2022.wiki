@@ -16,9 +16,12 @@
 * Ysabelle [response](https://aysabellegalvez.github.io/mediummassage.html)
 
 ##### Assignment for Thursday:
+* if you haven't handed in a mcluhan native js response - do so.
+* Start looking at [JQuery](https://jquery.com/) and come to class prepared to work with yr partner
 
 #### Class 19 - Thursday April 7
 * Intro to JQuery
-* Ama & Keiani 
-* Marshall & Tia
-* Shangyu & Alwyn
+* Pair programming studio
+  * Ama & Keiani 
+  * Marshall & Tia
+  * Shangyu & Alwyn
