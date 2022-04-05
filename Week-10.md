@@ -14,7 +14,8 @@
 * Marshall [response](https://marshall-design.github.io/week09/index.html)
 * Abraham [link](https://abrahamhung.github.io/webdev/mediumMassage.html)
 * Ysabelle [response](https://aysabellegalvez.github.io/mediummassage.html)
-*[Fei ](https://fei1121.github.io/week10/week10.html)
+* Fei [Response](https://fei1121.github.io/week10/week10.html)
+
 
 ##### Assignment for Thursday:
 * if you haven't handed in a mcluhan native js response - do so.
