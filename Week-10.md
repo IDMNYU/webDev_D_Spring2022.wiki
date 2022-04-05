@@ -21,3 +21,4 @@
 * Intro to JQuery
 * Ama & Keiani 
 * Marshall & Tia
+* Shangyu & Alwyn
