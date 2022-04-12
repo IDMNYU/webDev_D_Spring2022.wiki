@@ -3,5 +3,13 @@ jq pair programing critique!
 
 
 ##### Pair programming projects:
+##### Assignment for Thursday:
+Create a brief presentation (in html + CSS) final project pitch. Including:
+  * Site / App Concept
+  * Wireframe
+  * Basic site map
+  * Design strategy
+  * Specific tool kit you plan to use and specific functions y'all plan to utilize
+  * Post a link to your slidedeck [here]
 
 #### Class 23 - Thursday April 21
