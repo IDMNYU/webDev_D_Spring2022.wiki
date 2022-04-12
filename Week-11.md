@@ -8,6 +8,7 @@
   * araceli & gillian
   * Regina & Fei 
   * Kai & Winnie
+  * nadia + rob
 
 ##### Assignment for Thursday:
 Create a (quick) project presentation
