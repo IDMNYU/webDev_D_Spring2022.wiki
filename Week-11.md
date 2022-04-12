@@ -1,5 +1,6 @@
 #### Class 20 - Tuesday April 12
 * Intro to JQuery
+* [JQ pair programming project intro](https://github.com/IDMNYU/webDev_D_Spring2022/tree/main/week11)
 * Pair programming studio
   * Ama & Keiani 
   * Marshall & Tia
