@@ -5,6 +5,7 @@
   * Marshall & Tia
   * Shangyu & Alwyn
 araceli & gillian
+  * Regina & Fei 
 
 ##### Assignment for Thursday:
 
