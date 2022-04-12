@@ -4,8 +4,9 @@
   * Ama & Keiani 
   * Marshall & Tia
   * Shangyu & Alwyn
-araceli & gillian
+  * araceli & gillian
   * Regina & Fei 
+  * Kai & Winnie
 
 ##### Assignment for Thursday:
 
