@@ -9,5 +9,9 @@
   * Kai & Winnie
 
 ##### Assignment for Thursday:
+* create a (quick) project presentation
+
 
 #### Class 21 - Thursday April 14
+* jq pair programming pitches + discussion
+* pair programming studio
