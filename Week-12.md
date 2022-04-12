@@ -13,3 +13,4 @@ Create a brief presentation (in html + CSS) final project pitch. Including:
   * Post a link to your slidedeck [here]
 
 #### Class 23 - Thursday April 21
+final project pitch presentations
