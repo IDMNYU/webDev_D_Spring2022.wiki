@@ -9,7 +9,7 @@
   * Kai & Winnie
 
 ##### Assignment for Thursday:
-* create a (quick) project presentation
+Create a (quick) project presentation
 
 
 #### Class 21 - Thursday April 14
