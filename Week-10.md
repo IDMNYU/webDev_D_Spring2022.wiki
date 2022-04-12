@@ -20,7 +20,3 @@
 * keiani [neato](https://keiani-a.github.io/Week10/index.html)
 
 
-##### Assignment for Thursday:
-* if you haven't handed in a mcluhan native js response - do so.
-* Start looking at [JQuery](https://jquery.com/) and come to class prepared to work with yr partner
-
