@@ -1,6 +1,6 @@
 #### Class 22 - Tuesday April 19
 jq pair programing critique!
-
+Keiani + Ama [Welcome](https://aatlove01.github.io/Week11/entrance.html)
 
 ##### Pair programming projects:
 ##### Assignment for Thursday:
