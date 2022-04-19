@@ -6,6 +6,7 @@ jq pair programing critique!
 * Winnie & Kai [ghost](https://jin-kairui.github.io/nyu/2022/week11/bootitle.html)
 * Shangyu & Alwyn [project](https://xieshangyu.github.io/week13/index.html)
 * Regina & Fei [link](https://reginauwu.github.io/week11/week11.html)
+* Abraham [linkdirect](https://abrahamhung.github.io/webdev/pong.html)
 
 ##### Pair programming projects:
 ##### Assignment for Thursday:
