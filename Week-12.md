@@ -7,6 +7,7 @@ jq pair programing critique!
 * Shangyu & Alwyn [project](https://xieshangyu.github.io/week13/index.html)
 * Regina & Fei [link](https://reginauwu.github.io/week11/week11.html)
 * Abraham [linkdirect](https://abrahamhung.github.io/webdev/pong.html)
+* Marshall & Tia [Party](https://tianyue-yi.github.io/Week11/week11.html)
 
 ##### Pair programming projects:
 ##### Assignment for Thursday:
