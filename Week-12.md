@@ -8,6 +8,7 @@ jq pair programing critique!
 * Regina & Fei [link](https://reginauwu.github.io/week11/week11.html)
 * Abraham [linkdirect](https://abrahamhung.github.io/webdev/pong.html)
 * Marshall & Tia [Party](https://tianyue-yi.github.io/Week11/week11.html)
+* Vanessa and Ysabelle [project](https://aysabellegalvez.github.io/jquerypair2.html)
 
 ##### Pair programming projects:
 ##### Assignment for Thursday:
