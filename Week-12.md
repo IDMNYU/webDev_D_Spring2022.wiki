@@ -1,7 +1,7 @@
 #### Class 22 - Tuesday April 19
 jq pair programing critique!
 
-*Keiani + Ama [Welcome](https://aatlove01.github.io/Week11/entrance.html)
+* Keiani + Ama [Welcome](https://aatlove01.github.io/Week11/entrance.html)
 * araceli & gillian [garden](https://swampvermin.github.io/week11/11.html)
 * Winnie & Kai [ghost](https://jin-kairui.github.io/nyu/2022/week11/bootitle.html)
 * Shangyu & Alwyn [project](https://xieshangyu.github.io/week13/index.html)
