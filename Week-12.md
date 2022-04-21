@@ -20,5 +20,7 @@ Create a brief presentation (in html + CSS) final project pitch. Including:
   * Specific tool kit you plan to use and specific functions y'all plan to utilize
   * Post a link to your slidedeck [here]
 
+Ama [pitch](https://aatlove01.github.io/Week12/finalProposal.html)
+
 #### Class 23 - Thursday April 21
 final project pitch presentations
