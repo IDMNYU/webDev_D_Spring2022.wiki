@@ -29,6 +29,7 @@ Alwyn [Final Project Proposal](https://docs.google.com/presentation/d/1L-b-XJZok
 * Ysabelle [final project pitch presentation](https://docs.google.com/presentation/d/1fDhavtXsYIK5UvtAf7Iac3aC8yqVWsD1LNp7TKtkLKQ/edit#slide=id.g1221410eb3d_0_2035)
 * Winnie [idea](https://zwinniez.github.io/week12/)
 * Fei [pitch link](https://fei1121.github.io/week12/week12.html)
+* keiani [final project pitch](https://keiani-a.github.io/Week12/index.html)
 
 
 #### Class 23 - Thursday April 21
