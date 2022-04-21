@@ -30,6 +30,7 @@ Alwyn [Final Project Proposal](https://docs.google.com/presentation/d/1L-b-XJZok
 * Winnie [idea](https://zwinniez.github.io/week12/)
 * Fei [pitch link](https://fei1121.github.io/week12/week12.html)
 * keiani [final project pitch](https://keiani-a.github.io/Week12/index.html)
+* kai [final project pitch](https://jin-kairui.github.io/nyu/2022/week12/finalpitch.html)
 
 
 #### Class 23 - Thursday April 21
