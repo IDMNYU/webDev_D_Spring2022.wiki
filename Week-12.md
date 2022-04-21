@@ -21,6 +21,7 @@ Create a brief presentation (in html + CSS) final project pitch. Including:
   * Post a link to your slidedeck [here]
 
 Ama [pitch](https://aatlove01.github.io/Week12/finalProposal.html)
+
 Alwyn [Final Project Proposal](https://docs.google.com/presentation/d/1L-b-XJZokwtdF3xnWtOJB4TjyA6M1-H9/edit?usp=sharing&ouid=108789642144873505735&rtpof=true&sd=true)
 
 #### Class 23 - Thursday April 21
