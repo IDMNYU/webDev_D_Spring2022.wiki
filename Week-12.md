@@ -23,7 +23,7 @@ Create a brief presentation (in html + CSS) final project pitch. Including:
 Ama [pitch](https://aatlove01.github.io/Week12/finalProposal.html)
 
 Alwyn [Final Project Proposal](https://docs.google.com/presentation/d/1L-b-XJZokwtdF3xnWtOJB4TjyA6M1-H9/edit?usp=sharing&ouid=108789642144873505735&rtpof=true&sd=true)
-
+* Shangyu [final project pitcj](https://xieshangyu.github.io/ppt/index.html)
 * araceli [final project pitch](https://swampvermin.github.io/week12/html/12-1.html)
 * gillian [final project pitch](https://gbayne4.github.io/2021/Final%20Project%20Pitch/projectpitch.html)
 * Ysabelle [final project pitch presentation](https://docs.google.com/presentation/d/1fDhavtXsYIK5UvtAf7Iac3aC8yqVWsD1LNp7TKtkLKQ/edit#slide=id.g1221410eb3d_0_2035)
