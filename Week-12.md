@@ -25,6 +25,7 @@ Ama [pitch](https://aatlove01.github.io/Week12/finalProposal.html)
 Alwyn [Final Project Proposal](https://docs.google.com/presentation/d/1L-b-XJZokwtdF3xnWtOJB4TjyA6M1-H9/edit?usp=sharing&ouid=108789642144873505735&rtpof=true&sd=true)
 
 * araceli [final project pitch](https://swampvermin.github.io/week12/html/12-1.html)
+* gillian [final project pitch](https://gbayne4.github.io/2021/Final%20Project%20Pitch/projectpitch.html)
 
 #### Class 23 - Thursday April 21
 final project pitch presentations
