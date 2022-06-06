@@ -3,7 +3,7 @@ webDeb Section D - Class participants:
 * ☆ Ama - ♏[Ama's Site](https://aatlove01.github.io/)
 * ☆ Sidney - 💒 [site](https://sidadigun.github.io/)
 * ☆ Keiani - 😶‍🌫️, [site](https://keiani-a.github.io)
-* ☆ Gillian - 🔮, [site](https://gbayne4.github.io/2021/)
+* ☆ Gillian - 🔮, [site](https://gbayne4.github.io/2022/)
 * ☆ Ysabelle - 🔗 [site](https://aysabellegalvez.github.io/website.html)
 * ☆ Araceli - 🪲 [site](https://swampvermin.github.io/index.html)
 * ☆ Nadia - ✨, [Site](https://nadiaheikal.github.io/)
